@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections action="DELETE" form_id="7d639e29831832100a6b5ec6feaad345" sys_domain="global" table="x_1645280_collec_0_collection_items" version="3">
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_1645280_collec_0_collection_items</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>aes.creator</sys_created_by>
+            <sys_created_on>2025-09-30 05:51:44</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>7d639e29831832100a6b5ec6feaad345</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1645280_collec_0_collection_items</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Collection Tracker" source="x_1645280_collec_0">05cdce61831832100a6b5ec6feaad39d</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Collection Tracker">05cdce61831832100a6b5ec6feaad39d</sys_scope>
+            <sys_update_name>sys_ui_form_sections_7d639e29831832100a6b5ec6feaad345</sys_update_name>
+            <sys_updated_by>aes.creator</sys_updated_by>
+            <sys_updated_on>2025-09-30 05:51:44</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Collection Tracker">05cdce61831832100a6b5ec6feaad39d</application>
+        <file_path/>
+        <instance_id>464fd1f91b39f158c84543f4bd4bcbb0</instance_id>
+        <instance_name>dev182606</instance_name>
+        <name>sys_ui_form_sections_7d639e29831832100a6b5ec6feaad345</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_form_sections form_id="7d639e29831832100a6b5ec6feaad345" sys_domain="global" table="x_1645280_collec_0_collection_items" version="3"><sys_ui_form action="INSERT_OR_UPDATE"><name>x_1645280_collec_0_collection_items</name><roles/><sys_class_name>sys_ui_form</sys_class_name><sys_created_by>aes.creator</sys_created_by><sys_created_on>2025-09-30 05:51:44</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>7d639e29831832100a6b5ec6feaad345</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1645280_collec_0_collection_items</sys_name><sys_overrides/><sys_package display_value="Collection Tracker" source="x_1645280_collec_0">05cdce61831832100a6b5ec6feaad39d</sys_package><sys_policy/><sys_scope display_value="Collection Tracker">05cdce61831832100a6b5ec6feaad39d</sys_scope><sys_update_name>sys_ui_form_sections_7d639e29831832100a6b5ec6feaad345</sys_update_name><sys_updated_by>aes.creator</sys_updated_by><sys_updated_on>2025-09-30 05:51:44</sys_updated_on><sys_user/><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_form></sys_ui_form_sections></record_update>]]></payload>
+        <payload_hash>-187302745</payload_hash>
+        <record_name>collection items</record_name>
+        <reverted_from/>
+        <source>ddcd02a1831832100a6b5ec6feaad338</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>aes.creator</sys_created_by>
+        <sys_created_on>2025-09-30 05:53:58</sys_created_on>
+        <sys_id>6ae3d669831832100a6b5ec6feaad3f3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>199992f4fd60000001</sys_recorded_at>
+        <sys_updated_by>aes.creator</sys_updated_by>
+        <sys_updated_on>2025-09-30 05:53:58</sys_updated_on>
+        <type>Form Sections</type>
+        <update_guid>a2e3d66916183210af58b22101752bf3</update_guid>
+        <update_guid_history>a2e3d66916183210af58b22101752bf3:-187302745,22e3d6693218321035154176a1d5e4dc:-1299029414,f9639e298d183210faea43d3857a004b:-397744951,b1639e290c183210421c1b43109e2a48:-187302745</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>aes.creator</sys_created_by>
+        <sys_created_on>2025-09-30 05:59:51</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_form">sys_ui_form</sys_db_object>
+        <sys_id>09532b8eae084fda83ed09999dc30ce4</sys_id>
+        <sys_metadata>7d639e29831832100a6b5ec6feaad345</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1645280_collec_0_collection_items</sys_name>
+        <sys_package display_value="Collection Tracker" source="x_1645280_collec_0">05cdce61831832100a6b5ec6feaad39d</sys_package>
+        <sys_parent display_value="Collec 0 Collection Items">072e0aa1831832100a6b5ec6feaad385</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Collection Tracker">05cdce61831832100a6b5ec6feaad39d</sys_scope>
+        <sys_scope_delete display_value="">2b6a9d60d6744eb0a93a21babcbe4900</sys_scope_delete>
+        <sys_update_name>sys_ui_form_sections_7d639e29831832100a6b5ec6feaad345</sys_update_name>
+        <sys_update_version display_value="sys_ui_form_sections_7d639e29831832100a6b5ec6feaad345">6ae3d669831832100a6b5ec6feaad3f3</sys_update_version>
+        <sys_updated_by>aes.creator</sys_updated_by>
+        <sys_updated_on>2025-09-30 05:59:51</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

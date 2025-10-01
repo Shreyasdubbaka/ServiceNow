@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="072e0aa1831832100a6b5ec6feaad385" label="collection items" max_length="40" name="x_1645280_collec_0_collection_items" text_index="true" type="collection">
+        <element label="item" max_length="40" name="item" type="string"/>
+        <element label="date purchased" max_length="40" name="date_purchased" type="glide_date"/>
+        <element label="Cost" max_length="40" name="cost" type="integer"/>
+        <element label="value" max_length="40" name="value" type="string"/>
+        <element label="description" max_length="40" name="description" type="string"/>
+    </element>
+</database>
